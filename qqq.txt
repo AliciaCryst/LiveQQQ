@@ -1,105 +1,106 @@
-# QQQ holdings as of 2026-12-09; weight_pct is percentage points
+# QQQ holdings as of 2026-12-10; weight_pct is percentage points
 symbol	company	weight_pct
-AAPL	Apple Inc	8.828568
-MSFT	Microsoft Corp	5.851161
-NVDA	NVIDIA Corp	5.507080
-AMZN	Amazon.com Inc	4.770561
-MU	Micron Technology Inc	3.957210
-AMD	Advanced Micro Devices Inc	3.388630
-META	Meta Platforms Inc	3.325121
-TSLA	Tesla Inc	3.148584
-WMT	Walmart Inc	2.910104
-GOOGL	Alphabet Inc	2.849303
-SPCX	Space Exploration Technologies Corp	2.806160
-GOOG	Alphabet Inc	2.646241
-AVGO	Broadcom Inc	2.584738
-COST	Costco Wholesale Corp	2.273274
-CSCO	Cisco Systems Inc	2.252921
-PLTR	Palantir Technologies Inc	2.055036
-PANW	Palo Alto Networks Inc	1.761374
-INTC	Intel Corp	1.433611
-AMGN	Amgen Inc	1.241571
-TXN	Texas Instruments Inc	1.231839
-AMAT	Applied Materials Inc	1.228402
-CRWD	Crowdstrike Holdings Inc	1.195948
-NFLX	Netflix Inc	1.183242
-LIN	Linde PLC	1.139801
-LRCX	Lam Research Corp	1.139268
-GILD	Gilead Sciences Inc	1.008555
-PEP	PepsiCo Inc	0.892497
-KLAC	KLA Corp	0.889471
-SHOP	Shopify Inc	0.882817
-TMUS	T-Mobile US Inc	0.835611
-QCOM	QUALCOMM Inc	0.806011
-ADI	Analog Devices Inc	0.796212
-ISRG	Intuitive Surgical Inc	0.691081
-VRTX	Vertex Pharmaceuticals Inc	0.650156
-MRVL	Marvell Technology Inc	0.639712
-APP	AppLovin Corp	0.630726
-FTNT	Fortinet Inc	0.611537
-ADP	Automatic Data Processing Inc	0.606229
-SBUX	Starbucks Corp	0.584121
-ASML	ASML Holding NV	0.583546
-STX	Seagate Technology Holdings PLC	0.577984
-BKNG	Booking Holdings Inc	0.553629
-WDC	Western Digital Corp	0.538919
-MAR	Marriott International Inc/MD	0.527940
-SNDK	Sandisk Corp	0.518776
-REGN	Regeneron Pharmaceuticals Inc	0.504414
-MRNA	Moderna Inc	0.473856
-CMCSA	Comcast Corp	0.455875
-CSX	CSX Corp	0.437708
-CTAS	Cintas Corp	0.425978
-SNPS	Synopsys Inc	0.415491
-MNST	Monster Beverage Corp	0.408944
-CDNS	Cadence Design Systems Inc	0.407174
-CEG	Constellation Energy Corp	0.407026
-MDLZ	Mondelez International Inc	0.402372
-ADBE	Adobe Inc	0.392159
-ABNB	Airbnb Inc	0.377058
-INTU	Intuit Inc	0.368858
-HON	Honeywell International Inc	0.354347
-MELI	MercadoLibre Inc	0.351388
-ORLY	O'Reilly Automotive Inc	0.349533
-DASH	DoorDash Inc	0.334554
-ARM	ARM Holdings PLC	0.333163
-AEP	American Electric Power Co Inc	0.331954
-MPWR	Monolithic Power Systems Inc	0.316337
-NXPI	NXP Semiconductors NV	0.314496
-ROST	Ross Stores Inc	0.297207
-DDOG	Datadog Inc	0.293458
-FAST	Fastenal Co	0.290717
-PDD	PDD Holdings Inc	0.282200
-PCAR	PACCAR Inc	0.276664
-IDXX	IDEXX Laboratories Inc	0.268712
-HONA	Honeywell Aerospace Inc	0.257430
-CCEP	Coca-Cola Europacific Partners PLC	0.251143
-LITE	Lumentum Holdings Inc	0.247760
-FANG	Diamondback Energy Inc	0.241945
-ADSK	Autodesk Inc	0.235263
-XEL	Xcel Energy Inc	0.234799
-PYPL	PayPal Holdings Inc	0.230961
-BKR	Baker Hughes Co	0.229280
-ROP	Roper Technologies Inc	0.226806
-EXC	Exelon Corp	0.223041
-KDP	Keurig Dr Pepper Inc	0.220509
-FER	Ferrovial NV	0.216684
-TTWO	Take-Two Interactive Software Inc	0.213198
-TRI	Thomson Reuters Corp	0.200570
-PAYX	Paychex Inc	0.194607
-ODFL	Old Dominion Freight Line Inc	0.174417
-GEHC	GE HealthCare Technologies Inc	0.172444
-TER	Teradyne Inc	0.169574
-NQZ6	CME E-Mini NASDAQ 100 Index Future	0.166009
-RKLB	Rocket Lab Corp	0.164760
-WDAY	Workday Inc	0.160046
-ALAB	Astera Labs Inc	0.158061
-AXON	Axon Enterprise Inc	0.157896
-MCHP	Microchip Technology Inc	0.156800
-DXCM	Dexcom Inc	0.139291
-CPRT	Copart Inc	0.134218
-MSTR	Strategy Inc	0.121176
-ALNY	Alnylam Pharmaceuticals Inc	0.113946
-NBIS	Nebius Group NV	0.113218
-USD	CASH &amp; EQUIVALENTS	0.102505
-CRWV	CoreWeave Inc	0.102162
+AAPL	Apple Inc	8.843636
+MSFT	Microsoft Corp	5.819782
+NVDA	NVIDIA Corp	5.381557
+AMZN	Amazon.com Inc	4.783781
+MU	Micron Technology Inc	3.927622
+META	Meta Platforms Inc	3.426886
+AMD	Advanced Micro Devices Inc	3.259024
+TSLA	Tesla Inc	3.243369
+WMT	Walmart Inc	2.969496
+SPCX	Space Exploration Technologies Corp	2.926257
+GOOGL	Alphabet Inc	2.834814
+AVGO	Broadcom Inc	2.724465
+GOOG	Alphabet Inc	2.634377
+COST	Costco Wholesale Corp	2.317015
+CSCO	Cisco Systems Inc	2.241706
+PLTR	Palantir Technologies Inc	2.038903
+PANW	Palo Alto Networks Inc	1.753512
+INTC	Intel Corp	1.371718
+AMGN	Amgen Inc	1.256049
+NFLX	Netflix Inc	1.223912
+TXN	Texas Instruments Inc	1.207205
+CRWD	Crowdstrike Holdings Inc	1.176825
+AMAT	Applied Materials Inc	1.154456
+LIN	Linde PLC	1.150948
+LRCX	Lam Research Corp	1.092536
+GILD	Gilead Sciences Inc	1.029108
+PEP	PepsiCo Inc	0.907127
+KLAC	KLA Corp	0.872226
+SHOP	Shopify Inc	0.865738
+TMUS	T-Mobile US Inc	0.848434
+QCOM	QUALCOMM Inc	0.786675
+ADI	Analog Devices Inc	0.781070
+ISRG	Intuitive Surgical Inc	0.684829
+APP	AppLovin Corp	0.653904
+VRTX	Vertex Pharmaceuticals Inc	0.651464
+MRVL	Marvell Technology Inc	0.623726
+FTNT	Fortinet Inc	0.616141
+ADP	Automatic Data Processing Inc	0.615818
+SBUX	Starbucks Corp	0.581967
+ASML	ASML Holding NV	0.574431
+STX	Seagate Technology Holdings PLC	0.560319
+BKNG	Booking Holdings Inc	0.558044
+MAR	Marriott International Inc/MD	0.539196
+WDC	Western Digital Corp	0.524509
+REGN	Regeneron Pharmaceuticals Inc	0.513182
+SNDK	Sandisk Corp	0.490303
+MRNA	Moderna Inc	0.466926
+CMCSA	Comcast Corp	0.455718
+CSX	CSX Corp	0.438857
+CTAS	Cintas Corp	0.432963
+SNPS	Synopsys Inc	0.415367
+MNST	Monster Beverage Corp	0.410380
+MDLZ	Mondelez International Inc	0.408602
+CEG	Constellation Energy Corp	0.404764
+CDNS	Cadence Design Systems Inc	0.401198
+ADBE	Adobe Inc	0.397345
+ABNB	Airbnb Inc	0.378367
+INTU	Intuit Inc	0.374343
+ORLY	O'Reilly Automotive Inc	0.360493
+HON	Honeywell International Inc	0.352758
+MELI	MercadoLibre Inc	0.352721
+DASH	DoorDash Inc	0.333488
+AEP	American Electric Power Co Inc	0.330940
+ARM	ARM Holdings PLC	0.325053
+NXPI	NXP Semiconductors NV	0.311695
+MPWR	Monolithic Power Systems Inc	0.310484
+ROST	Ross Stores Inc	0.299264
+FAST	Fastenal Co	0.290620
+PDD	PDD Holdings Inc	0.286225
+DDOG	Datadog Inc	0.286194
+PCAR	PACCAR Inc	0.275309
+IDXX	IDEXX Laboratories Inc	0.273132
+CCEP	Coca-Cola Europacific Partners PLC	0.254273
+HONA	Honeywell Aerospace Inc	0.253995
+FANG	Diamondback Energy Inc	0.247651
+LITE	Lumentum Holdings Inc	0.242869
+XEL	Xcel Energy Inc	0.238414
+ADSK	Autodesk Inc	0.236500
+PYPL	PayPal Holdings Inc	0.229272
+ROP	Roper Technologies Inc	0.228996
+BKR	Baker Hughes Co	0.227235
+EXC	Exelon Corp	0.226881
+KDP	Keurig Dr Pepper Inc	0.220631
+FER	Ferrovial NV	0.211007
+TTWO	Take-Two Interactive Software Inc	0.206865
+TRI	Thomson Reuters Corp	0.196419
+PAYX	Paychex Inc	0.196371
+GEHC	GE HealthCare Technologies Inc	0.172269
+ODFL	Old Dominion Freight Line Inc	0.171749
+NQZ6	CME E-Mini NASDAQ 100 Index Future	0.166643
+RKLB	Rocket Lab Corp	0.166204
+TER	Teradyne Inc	0.162066
+WDAY	Workday Inc	0.159752
+AXON	Axon Enterprise Inc	0.153398
+ALAB	Astera Labs Inc	0.152579
+MCHP	Microchip Technology Inc	0.152184
+CPRT	Copart Inc	0.144931
+DXCM	Dexcom Inc	0.140667
+USD	CASH &amp; EQUIVALENTS	0.130621
+MSTR	Strategy Inc	0.114928
+ALNY	Alnylam Pharmaceuticals Inc	0.113808
+NBIS	Nebius Group NV	0.105464
+CRWV	CoreWeave Inc	0.098815
+EUR	CASH &amp; EQUIVALENTS	0.002658
